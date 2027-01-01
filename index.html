@@ -10,7 +10,7 @@
 <meta property="og:description" content="Документы приняты. Ключ у вас, Богдан.">
 <meta property="og:image" content="https://zeyroner.github.io/viper/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23fff' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23B3121D' d='M3 0h6v16H3zm8 0h2v16h-2z'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./a/index-Dn2ufxH0.js"></script>
+  <script type="module" crossorigin src="./a/index-DOSxZcnr.js"></script>
 </head>
 <body>
 <div id="view"></div>
@@ -22,22 +22,32 @@
   <table class="stamp" aria-hidden="true"><tr><td rowspan="2" class="no">VPR-ACR-2016.00.000</td><td>Лит.</td><td>Масса</td><td>Масштаб</td></tr><tr><td><b>П</b></td><td><b>1539</b></td><td><b>1:1</b></td></tr><tr><td class="nm" id="stampname">Испытательный стенд</td><td colspan="2">Лист 5</td><td>Листов 5</td></tr></table>
 </div>
 <div id="garage" hidden>
-  <div id="dots"></div>
-  <aside id="card" hidden><header><i></i><h2></h2></header><ul></ul><button data-do="sit" hidden>Сесть в салон</button><button data-do="shut" class="x" aria-label="Закрыть">Закрыть</button></aside>
+  <div id="dots" class="tags"></div><div id="inner" class="tags"></div>
+  <aside id="card" hidden><header><i></i><h2></h2></header><ul></ul><p class="cnt"></p><button data-do="sit" hidden>Сесть в салон</button><button data-do="shut" class="x" aria-label="Закрыть">Закрыть</button></aside>
   <section id="paint" aria-label="Цвет кузова"><div class="sw"></div><label><input type="checkbox" id="stripes" checked><span>Полосы</span></label></section>
-  <nav><button data-do="blueprint">Чертёж</button><button data-do="sit">Сесть в салон</button><button data-do="go" class="main">Поехали</button></nav>
+  <nav><button data-do="blueprint">Чертёж</button><button data-do="sit">Сесть в салон</button><button data-do="route">Путевой лист</button><button data-do="go" class="main">Поехали</button></nav>
   <button id="gear" data-do="pause">Настройки</button>
   <p id="ghint"></p>
 </div>
 <section id="act"><h2>Акт приёмки</h2><ol></ol><p class="cd">Акт принят. Код <b>0101</b></p><div id="nav"><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-11.5 6 9.5 0 5.2-6 9.5Z"/></svg><span></span></div></section>
 <div id="hud"></div>
+<div id="duo" hidden></div><div id="count" aria-live="assertive"></div>
 <div id="drift" hidden><b></b><span></span></div>
 <div id="hint" hidden></div>
 <div id="toast" role="status"></div>
 <div id="subs" hidden><p></p><button data-do="skip">Пропустить</button></div>
-<div id="pause" hidden><div class="sheet"><div class="left"><h1>Пауза</h1><div class="btns"><button class="main" data-do="resume">Продолжить</button><button data-do="garage" id="togarage">В гараж</button></div>
-  <fieldset id="fAssist"><legend>Помощь водителю</legend><div></div></fieldset><fieldset id="fQuality"><legend>Качество картинки</legend><div></div></fieldset><fieldset><legend>Громкость</legend><input type="range" id="vol" min="0" max="100" step="5" aria-label="Громкость"></fieldset></div>
-  <div class="right"><h2>Клавиши</h2><dl id="keys"></dl><h2>О проекте</h2><p>Подарок Богдану от Артема, личный и&nbsp;некоммерческий. 3D&#8209;модель «2016 Dodge Viper ACR»: Ddiaz Design, Sketchfab, лицензия CC&nbsp;BY-NC-SA&nbsp;4.0, для игры упрощена. Шрифты Oswald и&nbsp;PT&nbsp;Sans (OFL), движок three.js (MIT). Мир и&nbsp;звук сделаны программно.</p><button data-do="reset" class="low">Начать приёмку заново</button></div></div></div>
+<div id="pause" hidden><div class="sheet"><div class="left"><h1>Пауза</h1><div class="btns"><button class="main" data-do="resume">Продолжить</button><button data-do="route">Путевой лист</button><button data-do="garage" id="togarage">В гараж</button></div>
+  <fieldset id="fAssist"><legend>Помощь водителю</legend><div></div></fieldset><fieldset id="fTc"><legend>Антибукс TC: 0 выключен, 5 самый строгий</legend><div></div></fieldset><fieldset id="fHelp"><legend>Помощь клавиатуры</legend><div></div><p class="why">Плавно подаёт газ, тормоз и руль, пока держишь клавишу. «Выкл»: клавиши напрямую.</p></fieldset><fieldset id="fQuality"><legend>Качество картинки</legend><div></div></fieldset><fieldset><legend>Громкость</legend><input type="range" id="vol" min="0" max="100" step="5" aria-label="Громкость"></fieldset></div>
+  <div class="right"><h2>Клавиши</h2><dl id="keys"></dl><h2>О проекте</h2><p>Подарок Богдану от Артема, личный и&nbsp;некоммерческий. 3D&#8209;модель «2016 Dodge Viper ACR»: Ddiaz Design, Sketchfab, лицензия CC&nbsp;BY-NC-SA&nbsp;4.0, для игры упрощена. Шрифты Oswald и&nbsp;PT&nbsp;Sans (OFL), движок three.js (MIT), связь двух игроков Trystero (MIT). Мир, трек и&nbsp;звук сделаны программно.</p><button data-do="reset" class="low">Начать приёмку заново</button></div></div></div>
+<div id="route" hidden><div class="sheet way"><div class="hd"><h1>Путевой лист</h1><p>Машина: Viper ACR, номер «Богдан»<br>Бензин: полный бак</p></div>
+  <table><tr><td>Водитель</td><td><input type="text" id="me" maxlength="16" placeholder="твоё имя" autocomplete="off" spellcheck="false" aria-label="Твоё имя"></td></tr>
+  <tr><td>Напарник</td><td id="mate"></td></tr>
+  <tr><td>Куда</td><td><div class="pick" id="where"></div></td></tr>
+  <tr id="jobrow" hidden><td>Заезд</td><td><div class="pick" id="job"></div></td></tr>
+  <tr><td>Лучший круг</td><td><span class="pen" id="wbest"></span><span class="old" id="wold"></span></td></tr>
+  <tr><td>Призраки</td><td><div class="line" id="gown"></div><div class="line" id="gfriend"></div><p class="note" id="ghostnote">Призрак это запись круга. Сохрани свой в файл и отправь другу, а его файл загрузи кнопкой или перетащи прямо в окно.</p></td></tr></table>
+  <div class="btns"><button class="main" id="wgo">Выехать</button><button data-do="unroute">Назад</button></div><input type="file" id="gfile" accept=".viper" hidden></div></div>
+<div id="result" hidden><div class="sheet way"><div class="hd"><h1 id="rtitle"></h1><p>Судья: голубь<br>Фотофиниша нет, верим на слово</p></div><table id="rrows"></table><p class="note" id="rnote"></p><div class="btns"><button class="main" id="rmore">Ещё раз</button><button id="rroute">Путевой лист</button><button id="rclose">Кататься</button></div></div></div>
 <div id="final" hidden><div class="sheet"><h1>Акт приёмки-передачи</h1><p>Viper ACR 2016, экземпляр № 001 / 001. Владелец: Богдан.</p><ol></ol><div class="code"><span>Код приёмки</span><b></b></div><p class="wr">Впиши в&nbsp;бумажный экземпляр, лист&nbsp;5.</p><div class="otk"><b>ОТК</b><span>№ 10 ЦИЛИНДРОВ</span></div><button class="main" data-do="free">Кататься дальше</button></div></div>
 <div id="flash"></div>
 </body>
